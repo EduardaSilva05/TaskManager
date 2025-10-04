@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.mycompany.trabalhotestes.frameTarefasTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 14.26 s <<< FAILURE! -- in com.mycompany.trabalhotestes.frameTarefasTest
+com.mycompany.trabalhotestes.frameTarefasTest.naoDeveAdicionarTarefaSemTitulo -- Time elapsed: 2.431 s <<< FAILURE!
+java.lang.AssertionError: 
+[javax.swing.JOptionPane[message='Título não pode ser vazio', messageType=INFORMATION_MESSAGE, optionType=DEFAULT_OPTION, enabled=true, visible=true, showing=true] - property:'message'] 
+Expecting:
+ "Título não pode ser vazio"
+to match pattern:
+ "Título é obrigatório"
+	at com.mycompany.trabalhotestes.frameTarefasTest.naoDeveAdicionarTarefaSemTitulo(frameTarefasTest.java:63)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
